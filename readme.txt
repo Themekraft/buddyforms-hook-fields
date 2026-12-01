@@ -2,9 +2,9 @@
 Contributors: svenl77, konradS, themekraft, buddyforms, gfirem, marin250189
 Tags: form submission data, display form data, dynamic templates, content templates, form content templates
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.21-beta.1
+Stable tag: 1.3.21
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,13 @@ Yes. Hook Fields is a free add-on for BuddyForms.
 1. **BuddyForms Hook Fields - Form Builder "Field Options"** - Hook your BuddyForms form fields through the field options.
 
 == Changelog ==
+= 1.3.21 - 1 Dec 2026 =
+* The field value block is now called "BuddyForms Field Value" in the block inserter.
+* Fixed PHP warnings on every request when a form has no fields.
+* Removed unused code that tried to load the Freemius SDK from an old location.
+* Rewrote the plugin description.
+* Tested up to WordPress 7.2.
+
 = 1.3.20 - 17 Nov 2026 =
 * Security: field values shown through a dynamic content template are now escaped.
 * Fixed the documentation link of the template setting.
